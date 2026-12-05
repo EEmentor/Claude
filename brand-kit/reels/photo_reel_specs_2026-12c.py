@@ -15,7 +15,7 @@ REELS = {
   note='Which tool works your batteries hardest? Tell us in the comments', ai=True,
   scenes=[
    dict(img='app_powertools.jpg', k='Power tool batteries', h='Small pack,<br><em>huge current</em>', s=''),
-   dict(img='cell_p42a.jpg', k='High-drain cells', h=f'Up to <em>{kw("45 A")}</em><br>per cell', s='Molicel P42A · 21700 · 4200 mAh'),
+   dict(img='cell_p42a.jpg', k='High-drain cells', h=f'<em>{kw("45 A")}</em> from<br>one cell', s='Molicel P42A · 21700 · 4200 mAh'),
    dict(img='app_powertools.jpg', k='Heat', h='Heavy use<br><em>warms the cells</em>', s='Current limits and temperature protection set for your duty cycle'),
    dict(img='connectors.jpg', k='Interface', h='Fits your<br><em>tool slide</em>', s='Housing, terminals and connector fitted to your interface'),
    dict(img='cell_40t.jpg', k='Platform', h='Your voltage,<br><em>your runtime</em>', s='Series count for your platform, parallel groups for runtime'),
@@ -44,7 +44,7 @@ REELS = {
   end_h='Which one would<br><em>you unwrap?</em>', end_chips=['Drop-in', 'Smart', 'Wall · Portable'], end_img='ess_wall.webp',
   note='Which one would you unwrap? Tell us in the comments', ai=False,
   scenes=[
-   dict(img='ess_dropin.webp', k='Gift guide', h='Five boxes.<br><em>Pick one.</em>', s=''),
+   dict(img='ess_dropin.webp', k='Gift guide', h='Four boxes.<br><em>Pick one.</em>', s=''),
    dict(img='ess_dropin.webp', k='Box 1 · Drop-in', h=f'{kw("6Ah")} to<br><em>{kw("300Ah")}</em>', s='12V and 24V lead-acid replacement'),
    dict(img='ess_smart.webp', k='Box 2 · Smart', h='Checks in<br><em>on your phone</em>', s='Bluetooth or Wi-Fi monitoring'),
    dict(img='ess_wall.webp', k='Box 3 · Wall-mounted', h=f'Up to <em>15</em><br>in parallel', s='With or without built-in inverter'),
