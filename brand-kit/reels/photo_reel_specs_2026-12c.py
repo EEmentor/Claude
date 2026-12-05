@@ -28,7 +28,7 @@ REELS = {
    dict(img='diag_prismatic.png', k='Big cells', h=f'<em>{kw("280 Ah")}</em><br>in one cell', s='EVE LF280K · 3.2 V'),
    dict(img='diag_prismatic.png', k='Even bigger', h=f'<em>{kw("304 Ah")}</em><br>EVE LF304', s='Also 3.2 V nominal'),
    dict(img='diag_prismatic.png', k='16 in series', h=f'{kw("51.2 V")}<br><em>≈ {kw("14.3 kWh")}</em>', s='16 × LF280K · stacked face to face'),
-   dict(img='ds_pack.png', k='Your own cell', h='Or enter<br><em>your cell data</em>', s='Voltage, capacity, current, size and weight'),
+   dict(img='ds_config.png', k='Your own cell', h='Or enter<br><em>your cell data</em>', s='Voltage, capacity, current, size and weight'),
   ]),
  'starter': dict(url='energy.eementor.co/pages/deep-cycle-batteries', button='Choose a model', end_kicker=f'{kw("LiFePO4")} starter batteries',
   end_h='Strong start,<br><em>light weight</em>', end_chips=['Up to 1800A CCA', 'Up to 70% lighter', '2,000+ cycles'], end_img='deep_starter5.webp',
@@ -36,7 +36,7 @@ REELS = {
   scenes=[
    dict(img='deep_starter3.webp', k='Starter batteries', h='Turn the key.<br><em>It starts.</em>', s=''),
    dict(img='deep_starter5.webp', k='Cranking power', h=f'Up to<br><em>{kw("1800A")} CCA</em>', s='EE-LFP1280SC · 12.8V 80Ah car battery'),
-   dict(img='app_motorcycle.jpg', k='Motorcycles', h=f'<em>{kw("180A")}</em> to<br><em>{kw("700A")}</em> CCA', s='Motorcycle models from 0.6 kg'),
+   dict(img='deep_starter5.webp', k='Motorcycles', h=f'<em>{kw("180A")}</em> to<br><em>{kw("700A")}</em> CCA', s='Motorcycle models from 0.6 kg'),
    dict(img='deep_starter3.webp', k='Weight', h='Up to <em>70%</em><br>lighter', s='Compared with lead-acid'),
    dict(img='deep_starter5.webp', k='Life', h=f'<em>{kw("2,000+")}</em><br>cycles', s='Plug-and-play, no activation'),
   ]),
